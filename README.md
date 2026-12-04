@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0070-climbing-stairs) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0070-climbing-stairs) |
 ## Memoization
 |  |
@@ -29,4 +31,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0240-search-a-2d-matrix-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
