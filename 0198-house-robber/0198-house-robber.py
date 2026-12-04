@@ -1,0 +1,11 @@
+class Solution:
+    def rob(self, nums: list[int]) -> int:
+        prev1 = 0
+        prev2 = 0
+
+        for n in nums:
+            current = max(prev1,prev2 + n)
+            prev2 = prev1
+            prev1 = current
+
+        return prev1
