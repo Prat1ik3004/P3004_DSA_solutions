@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0015-3sum) |
 | [0198-house-robber](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0198-house-robber) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0240-search-a-2d-matrix-ii) |
 ## Binary Search
@@ -37,4 +38,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0062-unique-paths) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Prat1ik3004/P3004_DSA_solutions/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
